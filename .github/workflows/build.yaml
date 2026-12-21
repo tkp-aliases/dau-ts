@@ -36,7 +36,7 @@ jobs:
       - name: Setup Python
         uses: actions-ext/python/setup@fb98dab1f2c7df3a66fa52c2bdf5525ec28b2c4e
         with:
-          version: "3.11"
+          version: "3.12"
 
       - name: Install dependencies
         run: make develop

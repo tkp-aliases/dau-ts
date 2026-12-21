@@ -9,5 +9,5 @@ email: t.paine154@gmail.com
 github: tkp-aliases
 project_description: Alias for dau-timeseries
 project_name: dau-ts
-python_version_primary: '3.11'
+python_version_primary: '3.12'
 team: the dau-ts authors
